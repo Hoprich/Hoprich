@@ -22,3 +22,6 @@ Open this `android-prayer-alarm` directory as a project in Android Studio. Andro
 - This uses a foreground service started by an exact alarm receiver. It does not bypass silent/DND settings or guarantee display over the lock screen.
 - No production appointment sync, account authentication, rescheduling, reboot recovery, or duplicate suppression yet.
 - The existing browser push reminders remain unchanged.
+
+## Artifact recovery — 10 December 2026
+Regenerate the debug APK through the existing CI workflow for controlled device testing.
